@@ -1,0 +1,104 @@
+{
+  "updated": "2026-12-07",
+  "translations": [
+    {
+      "id": "kjv",
+      "label": "King James Version",
+      "lang": "en",
+      "script": "latin",
+      "file": "kjv.json",
+      "size": 4508063,
+      "sha256": "8f0ab65d5c7256212071287a5f81e23d50d4310ba5e5b447ff96c1d0e4357936",
+      "url": "kjv.json",
+      "verses": 0
+    },
+    {
+      "id": "niv",
+      "label": "NIV — New International Version",
+      "lang": "en",
+      "script": "latin",
+      "file": "niv.json",
+      "size": 4250904,
+      "sha256": "251de95fc5e58a0362cf864da86e4b3bb8e2bd9d9be60fff19d6d788f884e0e3",
+      "url": "niv.json",
+      "verses": 0
+    },
+    {
+      "id": "esv",
+      "label": "ESV — English Standard Version",
+      "lang": "en",
+      "script": "latin",
+      "file": "esv.json",
+      "size": 4332780,
+      "sha256": "774471c5968091bd264a6d7c4513ff6d672a0d3fe4564e106513532b92dd2a20",
+      "url": "esv.json",
+      "verses": 0
+    },
+    {
+      "id": "nkjv",
+      "label": "NKJV — New King James Version",
+      "lang": "en",
+      "script": "latin",
+      "file": "nkjv.json",
+      "size": 4440029,
+      "sha256": "bdf5bfe21b881624002e2b4434d7358c1078e7c266d4e037179f2c9df34eb854",
+      "url": "nkjv.json",
+      "verses": 0
+    },
+    {
+      "id": "hi",
+      "label": "हिन्दी — Hindi IRV",
+      "lang": "hi",
+      "script": "devanagari",
+      "file": "hi_irv.json",
+      "size": 9796345,
+      "sha256": "5cde1e4fbe0d09b69eb13f0a2afe9d7c8a8eea1334c77eabaece0d83446f9f10",
+      "url": "hi_irv.json",
+      "verses": 0
+    },
+    {
+      "id": "bn",
+      "label": "বাংলা — Bengali",
+      "lang": "bn",
+      "script": "bengali",
+      "file": "bn_bsi.json",
+      "size": 10249927,
+      "sha256": "79ec5b08c9542ff74031a68b5f582b634ebffc395d556180b172076454987625",
+      "url": "bn_bsi.json",
+      "verses": 0
+    },
+    {
+      "id": "as",
+      "label": "অসমীয়া — Assamese IRV",
+      "lang": "as",
+      "script": "bengali",
+      "file": "as_irv.json",
+      "size": 10796936,
+      "sha256": "d7198f28dec1b9cf55ad427d2eb19be565a7599c79a86dd8afb41fbd4d626a5c",
+      "url": "as_irv.json",
+      "verses": 0
+    },
+    {
+      "id": "kha",
+      "label": "Khasi — Ka Baibl",
+      "lang": "kha",
+      "script": "latin",
+      "file": "kha_khasi.json",
+      "size": 4770804,
+      "sha256": "49c780d381e94fd256ff21baeee4656789328911088c1e1c3a868ba470ed113b",
+      "url": "kha_khasi.json",
+      "verses": 0
+    },
+    {
+      "id": "lus",
+      "label": "Mizo ṭawng — Mizo Bible",
+      "lang": "lus",
+      "script": "latin",
+      "file": "lus_mizo.json",
+      "size": 3687678,
+      "sha256": "a90cf10a990e7b2e203b2a02224b3c261bdd979c0d3abfb857548991d5fb61f1",
+      "url": "lus_mizo.json",
+      "verses": 0
+    }
+  ]
+}

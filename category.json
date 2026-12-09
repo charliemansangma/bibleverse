@@ -1,0 +1,291 @@
+{
+  "updated": "2026-12-07",
+  "app_min_version": "1.0.1",
+  "format": "see README.md — category.json is the editable registry; catalog.json is generated from it by gen_catalog.py",
+  "categories": [
+    {
+      "id": "english",
+      "label": "English",
+      "translations": [
+        "kjv",
+        "niv",
+        "esv",
+        "nkjv"
+      ]
+    },
+    {
+      "id": "north-indian",
+      "label": "North Indian languages",
+      "translations": [
+        "hi",
+        "mr",
+        "gu",
+        "pa",
+        "or"
+      ]
+    },
+    {
+      "id": "eastern-indian",
+      "label": "Eastern Indian languages",
+      "translations": [
+        "bn",
+        "as"
+      ]
+    },
+    {
+      "id": "south-indian",
+      "label": "South Indian (Dravidian) languages",
+      "translations": [
+        "ta",
+        "te",
+        "ml",
+        "kn"
+      ]
+    },
+    {
+      "id": "north-east-indian",
+      "label": "North East Indian languages",
+      "translations": [
+        "grt",
+        "kha",
+        "lus"
+      ]
+    }
+  ],
+  "translations": {
+    "kjv": {
+      "id": "kjv",
+      "label": "King James Version",
+      "lang": "en",
+      "script": "latin",
+      "file": "kjv.json",
+      "edition": "KJV 1769",
+      "license": "Public domain",
+      "registered_in_app": true,
+      "status": "scaffold",
+      "verses": 0,
+      "notes": "Empty scaffold — fill verse text per book, keep 66 books with canonical chapter counts, then regenerate catalog.json (python gen_catalog.py)."
+    },
+    "niv": {
+      "id": "niv",
+      "label": "NIV — New International Version",
+      "lang": "en",
+      "script": "latin",
+      "file": "niv.json",
+      "edition": "NIV 2011",
+      "license": "© Biblica/Zondervan — licensed text required",
+      "registered_in_app": false,
+      "status": "scaffold",
+      "verses": 0,
+      "notes": "Empty scaffold — fill verse text per book, keep 66 books with canonical chapter counts, then regenerate catalog.json (python gen_catalog.py)."
+    },
+    "esv": {
+      "id": "esv",
+      "label": "ESV — English Standard Version",
+      "lang": "en",
+      "script": "latin",
+      "file": "esv.json",
+      "edition": "ESV 2016",
+      "license": "© Crossway — licensed text required",
+      "registered_in_app": false,
+      "status": "scaffold",
+      "verses": 0,
+      "notes": "Empty scaffold — fill verse text per book, keep 66 books with canonical chapter counts, then regenerate catalog.json (python gen_catalog.py)."
+    },
+    "nkjv": {
+      "id": "nkjv",
+      "label": "NKJV — New King James Version",
+      "lang": "en",
+      "script": "latin",
+      "file": "nkjv.json",
+      "edition": "NKJV 1982",
+      "license": "© Thomas Nelson — licensed text required",
+      "registered_in_app": false,
+      "status": "scaffold",
+      "verses": 0,
+      "notes": "Empty scaffold — fill verse text per book, keep 66 books with canonical chapter counts, then regenerate catalog.json (python gen_catalog.py)."
+    },
+    "hi": {
+      "id": "hi",
+      "label": "हिन्दी — Hindi IRV",
+      "lang": "hi",
+      "script": "devanagari",
+      "file": "hi_irv.json",
+      "edition": "Hindi IRV 2019",
+      "license": "CC BY-SA 4.0 — Bridge Connectivity Solutions",
+      "registered_in_app": true,
+      "status": "scaffold",
+      "verses": 0,
+      "notes": "Empty scaffold — fill verse text per book, keep 66 books with canonical chapter counts, then regenerate catalog.json (python gen_catalog.py)."
+    },
+    "as": {
+      "id": "as",
+      "label": "অসমীয়া — Assamese IRV",
+      "lang": "as",
+      "script": "bengali",
+      "file": "as_irv.json",
+      "edition": "Assamese IRV 2019",
+      "license": "CC BY-SA 4.0 — Bridge Connectivity Solutions",
+      "registered_in_app": false,
+      "status": "scaffold",
+      "verses": 0,
+      "notes": "Empty scaffold — fill verse text per book, keep 66 books with canonical chapter counts, then regenerate catalog.json (python gen_catalog.py)."
+    },
+    "bn": {
+      "id": "bn",
+      "label": "বাংলা — Bengali",
+      "lang": "bn",
+      "script": "bengali",
+      "file": "bn_bsi.json",
+      "edition": "Bengali BSI",
+      "license": "© Bible Society of India — licensed text required",
+      "registered_in_app": true,
+      "status": "scaffold",
+      "verses": 0,
+      "notes": "Empty scaffold — fill verse text per book, keep 66 books with canonical chapter counts, then regenerate catalog.json (python gen_catalog.py)."
+    },
+    "mr": {
+      "id": "mr",
+      "label": "मराठी — Marathi",
+      "lang": "mr",
+      "script": "devanagari",
+      "file": "mr_bsi.json",
+      "edition": "Marathi BSI",
+      "license": "© Bible Society of India — licensed text required",
+      "registered_in_app": true,
+      "status": "scaffold",
+      "verses": 0,
+      "notes": "Empty scaffold — fill verse text per book, keep 66 books with canonical chapter counts, then regenerate catalog.json (python gen_catalog.py)."
+    },
+    "gu": {
+      "id": "gu",
+      "label": "ગુજરાતી — Gujarati",
+      "lang": "gu",
+      "script": "gujarati",
+      "file": "gu_bsi.json",
+      "edition": "Gujarati BSI",
+      "license": "© Bible Society of India — licensed text required",
+      "registered_in_app": true,
+      "status": "scaffold",
+      "verses": 0,
+      "notes": "Empty scaffold — fill verse text per book, keep 66 books with canonical chapter counts, then regenerate catalog.json (python gen_catalog.py)."
+    },
+    "pa": {
+      "id": "pa",
+      "label": "ਪੰਜਾਬੀ — Punjabi",
+      "lang": "pa",
+      "script": "gurmukhi",
+      "file": "pa_bsi.json",
+      "edition": "Punjabi BSI",
+      "license": "© Bible Society of India — licensed text required",
+      "registered_in_app": true,
+      "status": "scaffold",
+      "verses": 0,
+      "notes": "Empty scaffold — fill verse text per book, keep 66 books with canonical chapter counts, then regenerate catalog.json (python gen_catalog.py)."
+    },
+    "or": {
+      "id": "or",
+      "label": "ଓଡ଼ିଆ — Odia",
+      "lang": "or",
+      "script": "oriya",
+      "file": "or_bsi.json",
+      "edition": "Odia BSI",
+      "license": "© Bible Society of India — licensed text required",
+      "registered_in_app": true,
+      "status": "scaffold",
+      "verses": 0,
+      "notes": "Empty scaffold — fill verse text per book, keep 66 books with canonical chapter counts, then regenerate catalog.json (python gen_catalog.py)."
+    },
+    "ta": {
+      "id": "ta",
+      "label": "தமிழ் — Tamil",
+      "lang": "ta",
+      "script": "tamil",
+      "file": "ta_bsi.json",
+      "edition": "Tamil BSI",
+      "license": "© Bible Society of India — licensed text required",
+      "registered_in_app": true,
+      "status": "scaffold",
+      "verses": 0,
+      "notes": "Empty scaffold — fill verse text per book, keep 66 books with canonical chapter counts, then regenerate catalog.json (python gen_catalog.py)."
+    },
+    "te": {
+      "id": "te",
+      "label": "తెలుగు — Telugu",
+      "lang": "te",
+      "script": "telugu",
+      "file": "te_bsi.json",
+      "edition": "Telugu BSI",
+      "license": "© Bible Society of India — licensed text required",
+      "registered_in_app": true,
+      "status": "scaffold",
+      "verses": 0,
+      "notes": "Empty scaffold — fill verse text per book, keep 66 books with canonical chapter counts, then regenerate catalog.json (python gen_catalog.py)."
+    },
+    "ml": {
+      "id": "ml",
+      "label": "മലയാളം — Malayalam",
+      "lang": "ml",
+      "script": "malayalam",
+      "file": "ml_bsi.json",
+      "edition": "Malayalam BSI",
+      "license": "© Bible Society of India — licensed text required",
+      "registered_in_app": true,
+      "status": "scaffold",
+      "verses": 0,
+      "notes": "Empty scaffold — fill verse text per book, keep 66 books with canonical chapter counts, then regenerate catalog.json (python gen_catalog.py)."
+    },
+    "kn": {
+      "id": "kn",
+      "label": "ಕನ್ನಡ — Kannada",
+      "lang": "kn",
+      "script": "kannada",
+      "file": "kn_bsi.json",
+      "edition": "Kannada BSI",
+      "license": "© Bible Society of India — licensed text required",
+      "registered_in_app": true,
+      "status": "scaffold",
+      "verses": 0,
+      "notes": "Empty scaffold — fill verse text per book, keep 66 books with canonical chapter counts, then regenerate catalog.json (python gen_catalog.py)."
+    },
+    "grt": {
+      "id": "grt",
+      "label": "A·chik — Garo",
+      "lang": "grt",
+      "script": "latin",
+      "file": "grt_garo.json",
+      "edition": "Garo (A·chik) Bible",
+      "license": "TBD — confirm with rights holder",
+      "registered_in_app": true,
+      "status": "scaffold",
+      "verses": 0,
+      "notes": "Empty scaffold — fill verse text per book, keep 66 books with canonical chapter counts, then regenerate catalog.json (python gen_catalog.py)."
+    },
+    "kha": {
+      "id": "kha",
+      "label": "Khasi — Ka Baibl",
+      "lang": "kha",
+      "script": "latin",
+      "file": "kha_khasi.json",
+      "edition": "Khasi Bible",
+      "license": "TBD — confirm with rights holder",
+      "registered_in_app": true,
+      "status": "scaffold",
+      "verses": 0,
+      "notes": "Empty scaffold — fill verse text per book, keep 66 books with canonical chapter counts, then regenerate catalog.json (python gen_catalog.py)."
+    },
+    "lus": {
+      "id": "lus",
+      "label": "Mizo ṭawng — Mizo Bible",
+      "lang": "lus",
+      "script": "latin",
+      "file": "lus_mizo.json",
+      "edition": "Mizo (Lushai) Bible",
+      "license": "TBD — confirm with rights holder",
+      "registered_in_app": false,
+      "status": "scaffold",
+      "verses": 0,
+      "notes": "Empty scaffold — fill verse text per book, keep 66 books with canonical chapter counts, then regenerate catalog.json (python gen_catalog.py)."
+    }
+  }
+}
